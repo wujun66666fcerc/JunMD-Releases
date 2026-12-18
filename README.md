@@ -1,2 +1,16 @@
-# JunMD-Releases
-JunMD · Windows x64 Markdown 编辑与阅读工具 | 版本公告、安装包和更新清单
+# JunMD
+
+Windows x64 本地 Markdown 阅读与编辑工具，支持原位编辑、源码对照、文档库、批注和阅读位置恢复。
+
+## [下载最新版 JunMD](https://github.com/wujun66666fcerc/JunMD-Releases/releases/latest)
+
+在发布页的 Assets 中下载名称以 `JunMD-Setup-` 开头、以 `-x64.exe` 结尾的文件。双击并选择「快速安装」。首次安装若需补装 Microsoft Edge WebView2，请保持联网。安装包未做 Windows 代码签名，请从本仓库获取。
+
+## 如何更新
+
+- 1.5.29 及更早版本请先保存文档、退出旧版，手动安装一次最新版。沿用原安装位置，无需卸载。
+- 从 1.5.30 起，默认检查官方更新。点「立即更新」将验证更新清单签名和安装包，保存后覆盖安装并重启。若有尚未命名的文档，请先选定保存位置。
+- 可在「设置中心 → 关于与更新」重新检查或关闭自动检查。检查只请求公开版本清单，不会上传文档与批注。
+- 希望在软件关闭时也能获知发布消息，可在本仓库选择 Watch → Custom → Releases。
+
+本仓库仅用于分发。GitHub 自动生成的 Source code 压缩包仅含本发行仓库资料，安装请使用上面的 exe 文件。
