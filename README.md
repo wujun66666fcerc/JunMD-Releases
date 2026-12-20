@@ -1,8 +1,8 @@
 # JunMD
 
-Windows x64 本地 Markdown 阅读与编辑工具，支持原位编辑、源码对照、文档库、批注和阅读位置恢复。
+Windows x64 本地 Markdown 阅读与编辑工具，支持图文混合粘贴、拖拽整理、原位编辑、分栏对照和页边批注。
 
-[项目源码](https://github.com/wujun66666fcerc/JunMD) · [界面实录](https://github.com/wujun66666fcerc/JunMD#界面实录) · [使用说明](https://github.com/wujun66666fcerc/JunMD/blob/main/docs/使用说明.md) · [反馈问题](https://github.com/wujun66666fcerc/JunMD/issues)
+[项目源码](https://github.com/wujun66666fcerc/JunMD) · [拖拽与粘贴演示](https://github.com/wujun66666fcerc/JunMD#从整理资料到分享图文) · [界面实录](https://github.com/wujun66666fcerc/JunMD#界面实录) · [使用说明](https://github.com/wujun66666fcerc/JunMD/blob/main/docs/使用说明.md) · [反馈问题](https://github.com/wujun66666fcerc/JunMD/issues)
 
 ## [下载最新版 JunMD](https://github.com/wujun66666fcerc/JunMD-Releases/releases/latest)
 
